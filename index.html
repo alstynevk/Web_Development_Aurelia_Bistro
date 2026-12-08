@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Aurelia Bistro — Contemporary seasonal dining, wood-fired specialties, and curated wines." />
+  <title>Aurelia Bistro | Seasonal Dining &amp; Wine</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Header & Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#hero" class="brand" aria-label="Aurelia Bistro Home">
+        <span class="brand-name">Aurelia</span>
+        <span class="brand-sub">Bistro</span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#story" class="nav-link">Our Story</a></li>
+          <li><a href="#menu" class="nav-link">Menu</a></li>
+          <li><a href="#gallery" class="nav-link">Gallery</a></li>
+          <li><a href="#reservations" class="nav-link">Reservations</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="tray-btn" id="open-tray-btn" aria-label="Open order tray" aria-controls="order-drawer" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z" />
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <path d="M16 10a4 4 0 0 1-8 0" />
+          </svg>
+          <span class="tray-label">Order</span>
+          <span class="tray-count" id="tray-count">0</span>
+        </button>
+
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation menu" aria-controls="main-nav" aria-expanded="false">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero" id="hero" aria-label="Welcome">
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <p class="eyebrow reveal">Est. 2019 &bull; Contemporary Kitchen &amp; Cellar</p>
+        <h1 class="hero-title reveal">Seasonal plates crafted over open fire.</h1>
+        <p class="hero-subtitle reveal">
+          Thoughtfully sourced ingredients, handmade pasta, and coastal flavours served in a warm, unhurried dining room.
+        </p>
+        <div class="hero-cta reveal">
+          <a href="#menu" class="btn btn-primary">Explore the Menu</a>
+          <a href="#reservations" class="btn btn-outline">Book a Table</a>
+        </div>
+        <div class="hero-meta reveal">
+          <div>
+            <span class="meta-label">Lunch &amp; Dinner</span>
+            <span class="meta-value">Tue &ndash; Sun, 12:00 PM &ndash; 11:00 PM</span>
+          </div>
+          <div>
+            <span class="meta-label">Location</span>
+            <span class="meta-value">42 Olive Grove Avenue, Indiranagar</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Story Section -->
+    <section class="section story-section" id="story">
+      <div class="container story-grid">
+        <div class="story-media reveal">
+          <img
+            src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=900&q=80"
+            alt="Warm interior of Aurelia Bistro dining room"
+            loading="lazy"
+            onerror="this.closest('.story-media').classList.add('img-fallback')"
+          />
+          <div class="story-badge">
+            <span class="badge-num">100%</span>
+            <span class="badge-text">Locally Sourced Seasonal Produce</span>
+          </div>
+        </div>
+        <div class="story-copy reveal">
+          <p class="section-eyebrow">Our Philosophy</p>
+          <h2 class="section-title">Honest cooking, unhurried hospitality.</h2>
+          <p>
+            Aurelia Bistro began with a simple idea: let peak-season harvests guide the menu. Every morning begins with deliveries from regional farms, small-batch cheesemakers, and coastal day-boat fisheries.
+          </p>
+          <p>
+            Our kitchen revolves around a custom oak-fired hearth, lending subtle smoke and depth to crisp flatbreads, charred vegetables, and slow-roasted meats.
+          </p>
+          <blockquote class="chef-quote">
+            &ldquo;Great dining doesn&rsquo;t need theatrics&mdash;just fresh ingredients treated with patience and a table surrounded by good company.&rdquo;
+            <cite>&mdash; Chef Matteo Bellini, Culinary Director</cite>
+          </blockquote>
+          <div class="stats-row">
+            <div class="stat-item">
+              <strong>38</strong>
+              <span>Rotating Seasonal Dishes</span>
+            </div>
+            <div class="stat-item">
+              <strong>120+</strong>
+              <span>Cellar Labels</span>
+            </div>
+            <div class="stat-item">
+              <strong>4.9</strong>
+              <span>Guest Rating</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="section menu-section" id="menu">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow">Seasonal Menu</p>
+          <h2 class="section-title">From the Hearth &amp; Pantry</h2>
+          <p class="section-lead">Browse by course, filter by dietary preference, or add dishes to your takeaway order tray.</p>
+        </div>
+
+        <div class="menu-controls reveal">
+          <div class="category-tabs" role="tablist" aria-label="Menu categories" id="category-tabs">
+            <button type="button" class="tab-btn active" role="tab" aria-selected="true" data-category="all">All</button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-category="starters">Starters</button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-category="mains">Mains</button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-category="desserts">Desserts</button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-category="beverages">Beverages</button>
+          </div>
+
+          <div class="filter-bar">
+            <div class="diet-filters" aria-label="Dietary filters">
+              <button type="button" class="chip-btn active" data-diet="all">All Diets</button>
+              <button type="button" class="chip-btn" data-diet="veg">Vegetarian</button>
+              <button type="button" class="chip-btn" data-diet="gf">Gluten-Free</button>
+              <button type="button" class="chip-btn" data-diet="signature">Chef&rsquo;s Pick</button>
+            </div>
+            <div class="search-wrap">
+              <label for="menu-search" class="sr-only">Search menu dishes</label>
+              <input type="search" id="menu-search" placeholder="Search dishes or ingredients..." autocomplete="off" />
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-grid" id="menu-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="section gallery-section" id="gallery">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow">Atmosphere</p>
+          <h2 class="section-title">Inside Aurelia</h2>
+          <p class="section-lead">Click any photograph to view full screen.</p>
+        </div>
+
+        <div class="gallery-grid" id="gallery-grid">
+          <figure class="gallery-item reveal" tabindex="0" data-index="0">
+            <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=800&q=80" alt="Wood-fired herb crusted roast with charred vegetables" loading="lazy" />
+            <figcaption>Wood-Fired Hearth Specialties</figcaption>
+          </figure>
+          <figure class="gallery-item reveal" tabindex="0" data-index="1">
+            <img src="https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=800&q=80" alt="Handmade saffron tagliatelle pasta plated fresh" loading="lazy" />
+            <figcaption>Handmade Daily Pasta</figcaption>
+          </figure>
+          <figure class="gallery-item reveal" tabindex="0" data-index="2">
+            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=80" alt="Evening candlelit dining tables in the main hall" loading="lazy" />
+            <figcaption>Evening Dining Room</figcaption>
+          </figure>
+          <figure class="gallery-item reveal" tabindex="0" data-index="3">
+            <img src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?auto=format&fit=crop&w=800&q=80" alt="Botanical citrus spritz cocktail garnished with rosemary" loading="lazy" />
+            <figcaption>Craft Botanical Cocktails</figcaption>
+          </figure>
+          <figure class="gallery-item reveal" tabindex="0" data-index="4">
+            <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=800&q=80" alt="Artisan dark chocolate tart with roasted hazelnuts" loading="lazy" />
+            <figcaption>Pastry &amp; Dessert Counter</figcaption>
+          </figure>
+          <figure class="gallery-item reveal" tabindex="0" data-index="5">
+            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=800&q=80" alt="Chef plating a seasonal starter with microgreens" loading="lazy" />
+            <figcaption>Open Kitchen Pass</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reservations Section -->
+    <section class="section reservation-section" id="reservations">
+      <div class="container reservation-layout">
+        <div class="reservation-info reveal">
+          <p class="section-eyebrow">Reservations</p>
+          <h2 class="section-title">Reserve Your Table</h2>
+          <p>
+            Join us for an intimate dinner, weekend lunch, or private celebration. For parties larger than 8 guests, please call our host desk directly.
+          </p>
+          <ul class="info-list">
+            <li><strong>Lunch:</strong> Tue &ndash; Sun, 12:00 PM &ndash; 3:30 PM</li>
+            <li><strong>Dinner:</strong> Tue &ndash; Sun, 6:30 PM &ndash; 11:00 PM</li>
+            <li><strong>Closed:</strong> Mondays</li>
+            <li><strong>Host Desk:</strong> +91 80 4123 8890</li>
+          </ul>
+        </div>
+
+        <form class="reservation-form reveal" id="reservation-form" novalidate>
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="res-name">Full Name</label>
+              <input type="text" id="res-name" name="name" placeholder="e.g. Rohan Kulkarni" required />
+              <span class="field-error" id="err-name" aria-live="polite"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="res-email">Email Address</label>
+              <input type="email" id="res-email" name="email" placeholder="you@example.com" required />
+              <span class="field-error" id="err-email" aria-live="polite"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="res-phone">Phone Number</label>
+              <input type="tel" id="res-phone" name="phone" placeholder="+91 98765 43210" required />
+              <span class="field-error" id="err-phone" aria-live="polite"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="res-guests">Guests</label>
+              <select id="res-guests" name="guests" required>
+                <option value="2" selected>2 Guests</option>
+                <option value="3">3 Guests</option>
+                <option value="4">4 Guests</option>
+                <option value="5">5 Guests</option>
+                <option value="6">6 Guests</option>
+                <option value="8">8 Guests</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="res-date">Date</label>
+              <input type="date" id="res-date" name="date" required />
+              <span class="field-error" id="err-date" aria-live="polite"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="res-time">Time Slot</label>
+              <select id="res-time" name="time" required>
+                <option value="12:30">12:30 PM</option>
+                <option value="13:30">1:30 PM</option>
+                <option value="19:00" selected>7:00 PM</option>
+                <option value="20:00">8:00 PM</option>
+                <option value="21:00">9:00 PM</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="res-notes">Special Requests (Optional)</label>
+            <textarea id="res-notes" name="notes" rows="3" placeholder="Allergies, window seating, anniversary note..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full">Confirm Reservation</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer" id="contact">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#hero" class="brand">
+          <span class="brand-name">Aurelia</span>
+          <span class="brand-sub">Bistro</span>
+        </a>
+        <p>Seasonal wood-fired dining, artisan pasta, and curated wines in the heart of the city.</p>
+      </div>
+
+      <div class="footer-col">
+        <h3>Visit Us</h3>
+        <p>42 Olive Grove Avenue<br />Indiranagar, Bengaluru 560038</p>
+        <p><a href="tel:+918041238890">+91 80 4123 8890</a></p>
+        <p><a href="mailto:hello@aureliabistro.com">hello@aureliabistro.com</a></p>
+      </div>
+
+      <div class="footer-col">
+        <h3>Hours</h3>
+        <p>Tuesday &ndash; Sunday<br />Lunch: 12:00 PM &ndash; 3:30 PM<br />Dinner: 6:30 PM &ndash; 11:00 PM</p>
+        <p>Monday: Closed</p>
+      </div>
+
+      <div class="footer-col">
+        <h3>Seasonal Notes</h3>
+        <p>Receive menu launches and cellar dinner invitations.</p>
+        <form class="newsletter-form" id="newsletter-form" novalidate>
+          <label for="newsletter-email" class="sr-only">Email for newsletter</label>
+          <input type="email" id="newsletter-email" placeholder="Your email address" required />
+          <button type="submit" class="btn btn-primary">Join</button>
+        </form>
+        <p class="newsletter-msg" id="newsletter-msg" aria-live="polite"></p>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; <span id="year"></span> Aurelia Bistro. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="#story">Our Story</a>
+        <a href="#menu">Menu</a>
+        <a href="#reservations">Reservations</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Slide-out Order Tray Drawer -->
+  <div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
+  <aside class="order-drawer" id="order-drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-title" hidden>
+    <div class="drawer-header">
+      <h2 id="drawer-title">Your Order Tray</h2>
+      <button type="button" class="icon-btn" id="close-tray-btn" aria-label="Close order tray">&times;</button>
+    </div>
+    <div class="drawer-body" id="tray-items"></div>
+    <div class="drawer-footer">
+      <div class="summary-row"><span>Subtotal</span><span id="tray-subtotal">&#8377;0</span></div>
+      <div class="summary-row"><span>GST (5%)</span><span id="tray-tax">&#8377;0</span></div>
+      <div class="summary-row total"><span>Total</span><span id="tray-total">&#8377;0</span></div>
+      <div class="drawer-actions">
+        <button type="button" class="btn btn-outline" id="clear-tray-btn">Clear</button>
+        <button type="button" class="btn btn-primary" id="checkout-btn">Place Pickup Order</button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer" hidden>
+    <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close gallery">&times;</button>
+    <button type="button" class="lightbox-nav prev" id="lightbox-prev" aria-label="Previous image">&#10094;</button>
+    <figure class="lightbox-stage">
+      <img id="lightbox-img" src="" alt="" />
+      <figcaption id="lightbox-caption"></figcaption>
+    </figure>
+    <button type="button" class="lightbox-nav next" id="lightbox-next" aria-label="Next image">&#10095;</button>
+  </div>
+
+  <!-- Confirmation Modal -->
+  <div class="modal" id="confirm-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-card">
+      <button type="button" class="icon-btn modal-close" id="modal-close" aria-label="Close dialog">&times;</button>
+      <p class="section-eyebrow" id="modal-eyebrow">Confirmed</p>
+      <h3 id="modal-title">Table Reserved</h3>
+      <p id="modal-body"></p>
+      <button type="button" class="btn btn-primary" id="modal-ok">Done</button>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <!-- Back to top -->
+  <button type="button" class="back-to-top" id="back-to-top" aria-label="Back to top" hidden>&uarr;</button>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
